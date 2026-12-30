@@ -71,7 +71,7 @@
 - Engineered a **2.0 m blended-wing-body (BWB)** UAV in SolidWorks, cross-validating **15.5–16.4 bare L/D** (**12.0–12.5 operational trimmed L/D**) across a dual-solver 24-point CFD study (Ansys Fluent RANS & SolidWorks) and structural core shear safety with **FoS = 2.66**.
 - Designed a phase-specific thrust-vectoring propulsion architecture calibrated across **29,997 MIT QPROP** blade-element operating points, integrating propulsion allocation matrices, stall derating, kinematic torque balancing, and stator thermal constraints.
 - Validated actuator mixing and control allocation across VTOL transition phases using **PX4 SITL and Gazebo**.
-- Architected decoupled split-compute avionics, dual-phase thermal management, encrypted cellular BVLOS telemetry with **Galileo OSNMA** authentication / GNSS-denied fallback, and a segregated FTS + ballistic parachute failsafe (**5.4 m/s descent rate**).
+- Architected decoupled split-compute avionics, thermal management, encrypted cellular BVLOS telemetry with **Galileo OSNMA** authentication / GNSS-denied fallback, and a segregated FTS + ballistic parachute failsafe (**5.4 m/s descent rate**).
 - Validated BVLOS mission margins using sim-to-real drag buffers, **+10% weather penalties**, and a **20% battery landing reserve (80% usable DoD)** on a fault-isolated dual-12S power bus.
 - Conceptualized rib-segmented BWB packaging with modular internal/external payload bays for single-person transport and rapid field assembly.
 - Achieved projected performance of **8–9 kg payload and 140–155 km pure cruise range**, delivering **70–90% higher payload capacity and ~1.5× cruise range** compared with comparable 2 m-class commercial VTOL platforms.
