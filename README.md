@@ -111,10 +111,6 @@
 - Implemented a GPS-denied localization fallback node that clusters **180-sample LiDAR scans** against 12 fixed landmarks during simulated GNSS outages.
 - Engineered fault-tolerant telemetry with adaptive payload shedding at **30% packet loss** and buffering of **250 path coordinates** during cellular communication blackouts.
 
-### **VigilAI**
-* **Focus:** AI Misinformation Checker using **Gemini API** and **Python**.
-* **Tech:** Multi-modal content extraction (audio, keyframes) for platform-wide detection.
-
 ---
 
 ## 🔗 Connect with Me
