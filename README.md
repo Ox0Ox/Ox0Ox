@@ -30,6 +30,7 @@
 ### ✈️ CAD, Aerodynamics & Systems Analysis
 <p align="left">
   <img src="https://img.shields.io/badge/SolidWorks-E2231A?style=flat-square&logoColor=white" alt="SolidWorks" />
+  <img src="https://img.shields.io/badge/Ansys_Fluent-FFB71B?style=flat-square&logoColor=black" alt="Ansys Fluent" />
   <img src="https://img.shields.io/badge/CFD_Analysis-00599C?style=flat-square&logoColor=white" alt="CFD" />
   <img src="https://img.shields.io/badge/Propulsion_&_Thermal_Sizing-FF6F00?style=flat-square&logoColor=white" alt="Propulsion and Thermal Sizing" />
   <img src="https://img.shields.io/badge/Kinematics-6A5ACD?style=flat-square&logoColor=white" alt="Kinematics" />
@@ -64,52 +65,25 @@
 
 ## 🏆 Featured Projects
 
-### Advanced BVLOS Hybrid VTOL UAV *(Proprietary Architecture)*
-**Role:** Lead Systems Designer  
-**Technologies:** Systems Engineering · PX4 · Powertrain Architecture · Aerodynamics · SolidWorks · Ansys Fluent · MIT QPROP · Kinematics · Conceptual Design
-
-- Engineered a **2.0 m blended-wing-body (BWB)** UAV in SolidWorks, cross-validating **15.5–16.4 bare L/D** (**12.0–12.5 operational trimmed L/D**) across a dual-solver 24-point CFD study (Ansys Fluent RANS & SolidWorks) and structural core shear safety with **FoS = 2.66**.
-- Designed a phase-specific thrust-vectoring propulsion architecture calibrated across **29,997 MIT QPROP** blade-element operating points, integrating propulsion allocation matrices, stall derating, kinematic torque balancing, and stator thermal constraints.
-- Validated actuator mixing and control allocation across VTOL transition phases using **PX4 SITL and Gazebo**.
-- Architected decoupled split-compute avionics, thermal management, encrypted cellular BVLOS telemetry with **Galileo OSNMA** authentication / GNSS-denied fallback, and a segregated FTS + ballistic parachute failsafe (**5.4 m/s descent rate**).
-- Validated BVLOS mission margins using sim-to-real drag buffers, **+10% weather penalties**, and a **20% battery landing reserve (80% usable DoD)** on a fault-isolated dual-12S power bus.
-- Conceptualized rib-segmented BWB packaging with modular internal/external payload bays for single-person transport and rapid field assembly.
-- Achieved projected performance of **8–9 kg payload and 140–155 km pure cruise range**, delivering **70–90% higher payload capacity and ~1.5× cruise range** compared with comparable 2 m-class commercial VTOL platforms.
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| **Advanced BVLOS Hybrid VTOL UAV** *(Patent Pending)* | 2.0 m BWB systems architecture: dual-solver CFD (`15.5–16.4` bare L/D), 29,997-pt QPROP sizing, PX4 SITL, Galileo OSNMA avionics & dual-12S power bus (`8–9 kg` payload, `140–155 km` cruise range) | [Repo](https://github.com/Ox0Ox/Advanced-BVLOS-Hybrid-VTOL-UAV_PatentPending) |
+| **e-Yantra Autonomous Drone** *(eYRC '25 Stage 2)* | Indoor ROS 2 + Betaflight + ELRS closed-loop UAV (`±0.4 m` accuracy), OpenCV overhead perception, PID + battery-voltage feedforward tuning & 555-timer payload hardware | [Repo](https://github.com/Ox0Ox/Eyantra-2025-26) · [Flight Videos](https://www.youtube.com/playlist?list=PLY2MeVQdqakQ) |
+| **BVLOS Autonomous Rover & GCS** | Split-compute ROS 2/Gazebo SIL testbed with Weighted Dijkstra planning, GPS-denied 180-pt LiDAR landmark clustering & fault-tolerant WebSocket GCS (`30%` packet-loss shedding) | [Repo](https://github.com/Ox0Ox/BVLOS_Rover) |
 
 ---
 
-### e-Yantra Robotics Competition (eYRC 2025) – Stage 2 Qualifier
-**Role:** Robotics & Drone Engineer  
-**Technologies:** ROS 2 Humble · Python · Gazebo · Betaflight · OpenCV · ELRS · Embedded Electronics
+## 🧩 Other Projects & Technical Breadth
+*Beyond core UAV, robotics, and control systems, I also build across RF/SDR telemetry, hardware PCB design, rapid prototyping, and full-stack web/AI tools:*
 
-- Integrated an indoor ROS 2 UAV testbed combining overhead-camera localization with an ELRS RF bridge to a Betaflight-controlled drone.
-- Achieved **±0.4 m positional accuracy** using PID-based stabilization and velocity damping.
-- Developed a non-blocking ROS 2 Action Server/Client framework supporting concurrent navigation, real-time telemetry, and stabilization.
-- Built an OpenCV-based overhead vision pipeline using adaptive colour thresholding for robust plant and asset detection under variable lighting.
-- Analysed flight telemetry to tune filters, voltage feedforward, and PWM ramping, reducing oscillations and current spikes.
-- Integrated a **CrazyF405HD flight controller** and resolved ESC compatibility mismatches.
-- Designed compact **555-timer-based latching circuits** with LED feedback for reliable pesticide payload state retention.
+| Project | Summary | Quick Access |
+| :--- | :--- | :--- |
+| **COMS-1 Weather Satellite Decoder** | L-Band SDR receiver, GNU Radio BPSK demodulator, Python 64-state Viterbi/CCSDS/DES-ECB decoder (`16,404` CADUs, `SSIM = 1.0` vs. SatDump) & FastAPI/Leaflet viewer | [Repo](https://github.com/Ox0Ox/COMS-1-Weather-Satellite-Decoder) |
+| **Recon Bot** *(Hackezee '25 Runner-Up)* | 8-hour rapid physical teleoperated rover build with real-time sonar/gas sensing & live browser telemetry dashboard | [Code](https://github.com/Ox0Ox/Hackathon/tree/main/Hackezee25) · [Deck](https://github.com/Ox0Ox/Hackathon/blob/main/Hackezee25/Hackezee-Hackathon-Entry-or-Robotics-Domain.pptx) |
+| **24V STM32F407 Motor Controller PCB** | Dual H-bridge, bxCAN transceiver, hardware watchdog & encoder interfaces designed for Formula Student steering control | [Schematic](https://github.com/Ox0Ox/Motor_Controller_Schematic_PCB/blob/main/SCH_MotorController_2026-11-09.pdf) · [PCB Layout](https://github.com/Ox0Ox/Motor_Controller_Schematic_PCB/blob/main/PCB_PCB1_2026-11-09.pdf) |
+| **Web, Browser Extensions & AI Hackathons** | Full-stack web apps, Chrome extensions, and Gemini multi-modal AI builds (misinformation detection, civic grievance tooling, React/Vite side UIs) | [VigilAI](https://github.com/Ox0Ox/Hackathon/tree/main/VigilAI) · [Extension](https://github.com/Ox0Ox/Hackathon/tree/main/vigil-extension) · [CodeFusion](https://github.com/Ox0Ox/Hackathon/tree/main/CodeFusion) · [WebPages](https://github.com/Ox0Ox/WebPages) |
 
----
-
-### Vega Racing Electric
-**Role:** Electronics & Hardware Integration Engineer  
-**Technologies:** Embedded Systems · Data Acquisition · LV Architecture · Wiring Harness · Telemetry · PCB Design
-
-- Collaborated on building and wiring the Low-Voltage (LV) distribution box; performed multimeter-based continuity mapping, pinout verification, and electrical isolation checks.
-- Designed the schematic and PCB layout for a **24V STM32F407 steering controller**, integrating dual H-bridges, CAN transceivers, watchdog circuitry, and encoder interfaces.
-- Collaborated on the vehicle telemetry and data-acquisition architecture, integrating subsystem sensor streams into a real-time driver dashboard interface.
-
----
-
-### BVLOS Autonomous Rover & Fault-Tolerant GCS Testbed
-**Role:** Systems & Simulation Engineer  
-**Technologies:** ROS 2 Humble · Gazebo · LiDAR Localization · Weighted Dijkstra · WebSockets · Python · HTML5 Canvas
-
-- Built a split-compute rover simulation using **Gazebo and ROS 2**, decoupled from a WebSocket-based HTML5 Ground Control Station (GCS).
-- Developed a Python-based **Weighted Dijkstra path-planning node** with line-of-sight waypoint smoothing and terrain-scaled velocity limits across multi-cost zones.
-- Implemented a GPS-denied localization fallback node that clusters **180-sample LiDAR scans** against 12 fixed landmarks during simulated GNSS outages.
-- Engineered fault-tolerant telemetry with adaptive payload shedding at **30% packet loss** and buffering of **250 path coordinates** during cellular communication blackouts.
+*Additional practice repositories in C, Python, ML, and Web fundamentals can be browsed in the [Repositories tab](https://github.com/Ox0Ox?tab=repositories).*
 
 ---
 
@@ -121,5 +95,3 @@
   <a href="https://github.com/Ox0Ox">
     <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-
-
